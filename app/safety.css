@@ -1,0 +1,38 @@
+.safety {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+  padding: 14px 16px;
+  border: 1px solid #ebd6ca;
+  border-radius: 18px;
+  background: #fff9f5d9;
+  color: #765f59;
+  text-align: left;
+}
+
+.safetyIcon {
+  flex: 0 0 auto;
+  color: #bc7164 !important;
+  font-size: 25px !important;
+}
+
+.safety strong {
+  display: block;
+  font-size: 12px;
+}
+
+.safety ul {
+  margin: 5px 0 0;
+  padding-left: 17px;
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.safety.compact {
+  margin: 22px 3px 0;
+  background: #f8f1ec;
+}
+
+.result + .safety {
+  margin-top: 18px;
+}
